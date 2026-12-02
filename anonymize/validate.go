@@ -58,6 +58,6 @@ var validDurationBuckets = map[string]bool{
 	"8-12 weeks": true, "12-24 weeks": true, "24+ weeks": true,
 }
 
-func isValidAgeRange(s string) bool  { return validAgeRanges[s] }
-func isValidBMIRange(s string) bool  { return validBMIRanges[s] }
+func isValidAgeRange(s string) bool       { return validAgeRanges[s] }
+func isValidBMIRange(s string) bool       { return validBMIRanges[s] }
 func isValidDurationBucket(s string) bool { return validDurationBuckets[s] }

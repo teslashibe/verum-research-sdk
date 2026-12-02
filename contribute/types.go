@@ -16,11 +16,11 @@ type SubmitResponse struct {
 }
 
 type PlatformStats struct {
-	TotalContributors int            `json:"total_contributors"`
-	TotalContributions int           `json:"total_contributions"`
-	CompoundsStudied  int            `json:"compounds_studied"`
-	ReportsPublished  int            `json:"reports_published"`
-	TopCompounds      []CompoundStat `json:"top_compounds"`
+	TotalContributors  int            `json:"total_contributors"`
+	TotalContributions int            `json:"total_contributions"`
+	CompoundsStudied   int            `json:"compounds_studied"`
+	ReportsPublished   int            `json:"reports_published"`
+	TopCompounds       []CompoundStat `json:"top_compounds"`
 }
 
 type CompoundStat struct {
@@ -39,17 +39,17 @@ type ReportSummary struct {
 
 type Report struct {
 	ReportSummary
-	ContentMD         string                `json:"content_md"`
+	ContentMD          string                  `json:"content_md"`
 	StatisticalResults stats.StatisticalResult `json:"statistical_results"`
-	Disclaimers       string                `json:"disclaimers"`
+	Disclaimers        string                  `json:"disclaimers"`
 }
 
 type Finding struct {
-	CompoundName string       `json:"compound_name"`
-	MetricName   string       `json:"metric_name"`
-	EffectSize   float64      `json:"effect_size"`
-	PValue       float64      `json:"p_value"`
-	SampleSize   int          `json:"sample_size"`
-	Summary      string       `json:"summary"`
-	ReportSlug   string       `json:"report_slug"`
+	CompoundName string  `json:"compound_name"`
+	MetricName   string  `json:"metric_name"`
+	EffectSize   float64 `json:"effect_size"`
+	PValue       float64 `json:"p_value"`
+	SampleSize   int     `json:"sample_size"`
+	Summary      string  `json:"summary"`
+	ReportSlug   string  `json:"report_slug"`
 }

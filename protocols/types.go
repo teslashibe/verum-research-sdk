@@ -79,18 +79,18 @@ type OutcomeSnapshot struct {
 type PeriodMetrics struct {
 	PeriodStart time.Time `json:"period_start"`
 	PeriodEnd   time.Time `json:"period_end"`
-	HRVAvg     *float64  `json:"hrv_avg,omitempty"`
-	RestingHR  *float64  `json:"resting_hr_avg,omitempty"`
-	Recovery   *float64  `json:"recovery_avg,omitempty"`
-	SleepScore *float64  `json:"sleep_score_avg,omitempty"`
-	DeepSleep  *float64  `json:"deep_sleep_avg,omitempty"`
-	StrainAvg  *float64  `json:"strain_avg,omitempty"`
-	VO2Max     *float64  `json:"vo2_max,omitempty"`
-	LeanMass   *float64  `json:"lean_mass_kg,omitempty"`
-	FatMass    *float64  `json:"fat_mass_kg,omitempty"`
-	BodyFatPct *float64  `json:"body_fat_pct,omitempty"`
-	CalorieAvg *float64  `json:"calorie_avg,omitempty"`
-	ProteinAvg *float64  `json:"protein_avg,omitempty"`
+	HRVAvg      *float64  `json:"hrv_avg,omitempty"`
+	RestingHR   *float64  `json:"resting_hr_avg,omitempty"`
+	Recovery    *float64  `json:"recovery_avg,omitempty"`
+	SleepScore  *float64  `json:"sleep_score_avg,omitempty"`
+	DeepSleep   *float64  `json:"deep_sleep_avg,omitempty"`
+	StrainAvg   *float64  `json:"strain_avg,omitempty"`
+	VO2Max      *float64  `json:"vo2_max,omitempty"`
+	LeanMass    *float64  `json:"lean_mass_kg,omitempty"`
+	FatMass     *float64  `json:"fat_mass_kg,omitempty"`
+	BodyFatPct  *float64  `json:"body_fat_pct,omitempty"`
+	CalorieAvg  *float64  `json:"calorie_avg,omitempty"`
+	ProteinAvg  *float64  `json:"protein_avg,omitempty"`
 }
 
 type BodyComposition struct {
