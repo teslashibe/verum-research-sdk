@@ -19,22 +19,22 @@ type Demographics struct {
 }
 
 type AnonymizedContribution struct {
-	CompoundID     string            `json:"compound_id"`
-	CompoundName   string            `json:"compound_name"`
-	DoseBucket     string            `json:"dose_bucket"`
-	Frequency      string            `json:"frequency"`
-	Route          string            `json:"route"`
-	DurationBucket string            `json:"duration_bucket"`
-	GoalCategory   string            `json:"goal_category,omitempty"`
-	AgeRange       string            `json:"age_range,omitempty"`
-	Sex            string            `json:"sex,omitempty"`
-	BMIRange       string            `json:"bmi_range,omitempty"`
-	OutcomeDeltas  map[string]float64 `json:"outcome_deltas"`
+	CompoundID     string                 `json:"compound_id"`
+	CompoundName   string                 `json:"compound_name"`
+	DoseBucket     string                 `json:"dose_bucket"`
+	Frequency      string                 `json:"frequency"`
+	Route          string                 `json:"route"`
+	DurationBucket string                 `json:"duration_bucket"`
+	GoalCategory   string                 `json:"goal_category,omitempty"`
+	AgeRange       string                 `json:"age_range,omitempty"`
+	Sex            string                 `json:"sex,omitempty"`
+	BMIRange       string                 `json:"bmi_range,omitempty"`
+	OutcomeDeltas  map[string]float64     `json:"outcome_deltas"`
 	SideEffects    []AnonymizedSideEffect `json:"side_effects,omitempty"`
-	SelfRating     *int              `json:"self_rating,omitempty"`
-	Hash           string            `json:"contribution_hash"`
-	SchemaVersion  string            `json:"schema_version"`
-	ContributedAt  string            `json:"contributed_at"` // month precision: "2026-03"
+	SelfRating     *int                   `json:"self_rating,omitempty"`
+	Hash           string                 `json:"contribution_hash"`
+	SchemaVersion  string                 `json:"schema_version"`
+	ContributedAt  string                 `json:"contributed_at"` // month precision: "2026-03"
 }
 
 type AnonymizedSideEffect struct {

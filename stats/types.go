@@ -21,9 +21,9 @@ type Metric struct {
 }
 
 type DoseResponseCurve struct {
-	CompoundID   string             `json:"compound_id"`
-	CompoundName string             `json:"compound_name"`
-	MetricName   string             `json:"metric_name"`
+	CompoundID   string              `json:"compound_id"`
+	CompoundName string              `json:"compound_name"`
+	MetricName   string              `json:"metric_name"`
 	Points       []DoseResponsePoint `json:"points"`
 }
 
@@ -36,15 +36,15 @@ type DoseResponsePoint struct {
 }
 
 type ConfoundReport struct {
-	Warnings      []string            `json:"warnings"`
-	Demographics  map[string]int      `json:"demographics"`
-	SkewedFields  []string            `json:"skewed_fields"`
-	IsReliable    bool                `json:"is_reliable"`
+	Warnings     []string       `json:"warnings"`
+	Demographics map[string]int `json:"demographics"`
+	SkewedFields []string       `json:"skewed_fields"`
+	IsReliable   bool           `json:"is_reliable"`
 }
 
 type StatisticalResult struct {
-	StudyTitle   string          `json:"study_title"`
-	Cohort       CohortAnalysis  `json:"cohort"`
-	Confounds    ConfoundReport  `json:"confounds"`
+	StudyTitle   string             `json:"study_title"`
+	Cohort       CohortAnalysis     `json:"cohort"`
+	Confounds    ConfoundReport     `json:"confounds"`
 	DoseResponse *DoseResponseCurve `json:"dose_response,omitempty"`
 }

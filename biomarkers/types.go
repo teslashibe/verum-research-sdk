@@ -22,11 +22,11 @@ const (
 type RefRangeType string
 
 const (
-	RefRangeMinMax      RefRangeType = "min_max"       // 50-180
-	RefRangeLessThan    RefRangeType = "less_than"      // <200
-	RefRangeGreaterThan RefRangeType = "greater_than"   // >= 40
-	RefRangeLessEqual   RefRangeType = "less_equal"     // <= 13.5
-	RefRangeTiered      RefRangeType = "tiered"         // optimal/moderate/high
+	RefRangeMinMax      RefRangeType = "min_max"      // 50-180
+	RefRangeLessThan    RefRangeType = "less_than"    // <200
+	RefRangeGreaterThan RefRangeType = "greater_than" // >= 40
+	RefRangeLessEqual   RefRangeType = "less_equal"   // <= 13.5
+	RefRangeTiered      RefRangeType = "tiered"       // optimal/moderate/high
 )
 
 type Flag string
@@ -39,17 +39,17 @@ const (
 )
 
 type Biomarker struct {
-	Name           string       `json:"name"`
-	LOINCCode      string       `json:"loinc_code,omitempty"`
-	Category       Category     `json:"category"`
-	Unit           string       `json:"unit"`
-	RefRangeType   RefRangeType `json:"ref_range_type"`
-	RefRangeLow    *float64     `json:"ref_range_low,omitempty"`
-	RefRangeHigh   *float64     `json:"ref_range_high,omitempty"`
-	OptimalLow     *float64     `json:"optimal_low,omitempty"`
-	OptimalHigh    *float64     `json:"optimal_high,omitempty"`
-	PeptideRelevance string     `json:"peptide_relevance,omitempty"`
-	Aliases        []string     `json:"aliases,omitempty"`
+	Name             string       `json:"name"`
+	LOINCCode        string       `json:"loinc_code,omitempty"`
+	Category         Category     `json:"category"`
+	Unit             string       `json:"unit"`
+	RefRangeType     RefRangeType `json:"ref_range_type"`
+	RefRangeLow      *float64     `json:"ref_range_low,omitempty"`
+	RefRangeHigh     *float64     `json:"ref_range_high,omitempty"`
+	OptimalLow       *float64     `json:"optimal_low,omitempty"`
+	OptimalHigh      *float64     `json:"optimal_high,omitempty"`
+	PeptideRelevance string       `json:"peptide_relevance,omitempty"`
+	Aliases          []string     `json:"aliases,omitempty"`
 }
 
 type LabResult struct {
@@ -67,10 +67,10 @@ type LabResult struct {
 
 type LabReport struct {
 	LabProvider    string      `json:"lab_provider"`
-	CollectionDate string     `json:"collection_date"`
-	ReportDate     string     `json:"report_date,omitempty"`
-	PanelName      string     `json:"panel_name,omitempty"`
-	Fasting        bool       `json:"fasting"`
+	CollectionDate string      `json:"collection_date"`
+	ReportDate     string      `json:"report_date,omitempty"`
+	PanelName      string      `json:"panel_name,omitempty"`
+	Fasting        bool        `json:"fasting"`
 	Results        []LabResult `json:"results"`
 }
 
